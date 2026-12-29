@@ -452,7 +452,7 @@ section.block.dark-band{padding-top:4px}}
 @media (max-width:920px){.hero-trust b{font-size:34px}}
 @media (max-width:760px){.cta-order{font-size:21px;letter-spacing:.12em}
 .tiles .tile:nth-child(4) .psy{text-align:center}}
-.hero h1{display:flex;align-items:center;justify-content:space-between;width:100%;background-image:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:#fff;color:#fff;animation:none}
+.hero h1{display:flex;align-items:center;justify-content:flex-start;width:100%;background-image:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:#fff;color:#fff;animation:none}
 .hero h1 .h1-part{flex:none;background-image:linear-gradient(180deg,#fff 0%,#fff 40%,#D9E9FF 58%,#fff 80%,#F6FAFF 100%);background-size:100% 220%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:white-sheen-y 4.5s ease-in-out infinite alternate}
 .hero h1 .cut{flex:none;line-height:1.02;padding:.05em .26em .11em;margin:0;border-width:4.5px;border-radius:13px;text-shadow:0 3px 0 rgba(0,0,0,.35),0 0 20px rgba(255,255,255,.6)}
 @media (max-width:760px){.hero h1{line-height:1.1}
@@ -1276,7 +1276,7 @@ html[lang="en"] .sticky-top .mainnav>a,html[lang="en"] .sticky-top .lang-drop su
 .hero-v13 .wrap{max-width:1280px;padding:18px 16px 20px}
 .hero-v13-box{display:flex;align-items:center;gap:16px;background:#04122B;border:2px solid rgba(226,184,74,.75);border-radius:20px;padding:20px 14px 20px 20px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
 .hero-v13-text{flex:1;min-width:0}
-.hero-v13-line1{display:flex;align-items:center;gap:6px;margin:0;font-family:"Noto Sans TC","Noto Sans SC",sans-serif;font-weight:900;font-size:clamp(30px,6.41vw,82px);line-height:1.15;letter-spacing:-.045em;color:#fff;white-space:nowrap}
+.hero-v13 h1.hero-v13-line1{display:flex;align-items:center;justify-content:flex-start;gap:6px;width:auto;margin:0;font-family:"Noto Sans TC","Noto Sans SC",sans-serif;font-weight:900;font-size:clamp(30px,6.41vw,82px);line-height:1.15;letter-spacing:-.045em;color:#fff;white-space:nowrap}
 .hero-v13-line2{margin:40px 0 0;font-family:"Noto Sans TC","Noto Sans SC",sans-serif;font-weight:900;font-size:clamp(36px,7.58vw,97px);line-height:1.15;letter-spacing:-.045em;color:#FF3B30;-webkit-text-stroke:5px #fff;paint-order:stroke fill;white-space:nowrap}
 html[lang="zh-Hans"] .hero-v13-line1{font-size:clamp(28px,5.94vw,76px)}
 html[lang="en"] .hero-v13-line1{font-size:clamp(24px,4.22vw,54px);letter-spacing:-.02em}
