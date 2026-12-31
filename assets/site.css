@@ -1345,3 +1345,24 @@ html[lang="en"] .hero-v13-char figcaption{font-size:18px}
   }
   html[lang="en"] .sticky-top .brand .name { font-size: 20px; }
 }
+
+
+/* card-align-1855: desktop content edges match the hero gold frame and red notice bar */
+@media (min-width: 761px) {
+  .wrap:not(.bar) {
+    max-width: 1280px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .kw-zone .wrap,
+  footer .wrap {
+    max-width: 1280px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  body > table.terms {
+    width: min(1248px, calc(100% - 32px));
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
