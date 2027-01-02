@@ -1,8 +1,8 @@
 # 金融V信用卡
 
-> 香港信用卡・銀行戶口・AML 審查・貸款實戰攻略。姊妹主站：https://vfinancehk.com/
+> 香港信用卡・銀行戶口・券商開戶・AML 審查・貸款實戰攻略。姊妹主站：https://vfinancehk.com/
 
-更新日期：2026-12-29
+更新日期：2027-01-03
 
 免責聲明：本網站及內容營運者並非香港證券及期貨事務監察委員會（SFC）持牌人士。全站內容只是金融V個人實戰總結分享，僅供一般資訊參考，並不構成任何投資建議、金融產品推介、借貸游說或任何形式之要約（或要約邀請）。本站現階段暫未掛載申請連結。借定唔借？還得到先好借！忠告：借錢梗要還，咪俾錢中介。
 
@@ -30,6 +30,7 @@
 - [銀行戶口分散風險](https://card.vfinancehk.com/bank-account-diversification/)
 - [投資戶口提款入銀行](https://card.vfinancehk.com/investment-account-withdrawal/)
 - [大額資金進出合規](https://card.vfinancehk.com/large-fund-flows-compliance/)
+- [券商開戶與AML審查](https://card.vfinancehk.com/broker-account-aml/)
 - [免責聲明](https://card.vfinancehk.com/disclaimer/)
 
 ## 简体中文内页
@@ -51,6 +52,7 @@
 - [银行账户怎么分散，日常账户和核心账户怎么分开](https://card.vfinancehk.com/sc/bank-account-diversification/)
 - [投资账户提款入银行，银行问起怎么答](https://card.vfinancehk.com/sc/investment-account-withdrawal/)
 - [资金来源正当，为什么银行仍然会查](https://card.vfinancehk.com/sc/large-fund-flows-compliance/)
+- [券商开户与AML审查](https://card.vfinancehk.com/sc/broker-account-aml/)
 - [免责声明](https://card.vfinancehk.com/sc/disclaimer/)
 
 ## English pages
@@ -72,4 +74,5 @@
 - [How to diversify bank accounts and separate daily and core accounts](https://card.vfinancehk.com/en/bank-account-diversification/)
 - [Investment account withdrawal to bank: how to answer the bank](https://card.vfinancehk.com/en/investment-account-withdrawal/)
 - [Why banks still review legitimate sources of funds](https://card.vfinancehk.com/en/large-fund-flows-compliance/)
+- [Broker account opening and AML reviews](https://card.vfinancehk.com/en/broker-account-aml/)
 - [Disclaimer](https://card.vfinancehk.com/en/disclaimer/)
